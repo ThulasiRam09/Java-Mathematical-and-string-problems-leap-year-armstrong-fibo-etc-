@@ -1,0 +1,66 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "DiagonalSum",
+      "request": "launch",
+      "mainClass": "DiagonalSum",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "type": "java",
+      "name": "SecLargest",
+      "request": "launch",
+      "mainClass": "SecLargest",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "type": "java",
+      "name": "LargestPrimeFactor",
+      "request": "launch",
+      "mainClass": "LargestPrimeFactor",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "type": "java",
+      "name": "LargestNo",
+      "request": "launch",
+      "mainClass": "LargestNo",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "type": "java",
+      "name": "FibonnaciDivBy3or5",
+      "request": "launch",
+      "mainClass": "FibonnaciDivBy3or5",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "type": "java",
+      "name": "Star",
+      "request": "launch",
+      "mainClass": "Star",
+      "projectName": "javaintropro_c21fd077"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/naina/OneDrive/Desktop/JAVA/javaintropro",
+      "program": "c:/Users/naina/OneDrive/Desktop/JAVA/javaintropro/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
